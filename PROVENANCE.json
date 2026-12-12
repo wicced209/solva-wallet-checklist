@@ -1,0 +1,74 @@
+{
+  "name": "wallet-checklist",
+  "version": "0.1.0",
+  "prepared": "2026-12-11",
+  "owner": "Jesse Armando Martinez Junior",
+  "license": "Apache-2.0",
+  "hash_algorithm": "SHA3-512",
+  "hash_scope": "Every file in this repository except PROVENANCE.json itself, hashed over raw file bytes.",
+  "source": "Extracted client-side wallet-security checklist pattern (eight-item checklist scoring, EIP-55/Solana/Bitcoin public-address verification, pre-sign flag logic, ML-KEM envelope backup plan) from the owner's non-custodial wallet work. No server code, no credentials, no key material included. Library refuses secret-material shapes.",
+  "consult": {
+    "file": "wallet_checklist_consult_2026-12-11.json",
+    "location": "owner workspace hyper_analysis (outside this repository)",
+    "sha3_512": "cadd0b3bf293c14a7bd2c5a3f89a181dad41efa7700b13202e1cc72988861f18778a3a7b334d56f19a64716925a08be0c05003221ab60ad545029dc2136ab5e5",
+    "use": "Jesse AI /command plain-paragraph consult, one category (wallet checklist library open source); returned guidance was directional only (non-custodial, client-side, voice-first) and no code was copied from it."
+  },
+  "files": {
+    ".gitignore": {
+      "sha3_512": "78acea2e89cd3da928f7bf4cd7b577b3db5a0e670e81e4af70084d2eb3b890203b33a916ccc0dfc49e08b74356378960354ac45d1670a2636c061abdde6e634f",
+      "bytes": 51
+    },
+    "LICENSE": {
+      "sha3_512": "cacdb3350627166f556d5b129a58c3a7da664152af3a79df54bfef0594cf1df55f97024c2aa444fc655bb66f4d0cf5623004b239555950b91db3cbc159c3985b",
+      "bytes": 11358
+    },
+    "NOTICE": {
+      "sha3_512": "b918737737f38ffad800bc22953fdb948ee0bfb297574a52a2f8c2e651e8f879dba666c92dd97ca6145453524736329f712923a4a6baeae243a1573a126626b5",
+      "bytes": 1463
+    },
+    "README.md": {
+      "sha3_512": "ede0d279707e39bdb7af771d8931fa7696ebfd14ed9caf7d8aaa5a4644ff9b51fb796ee9bfdf8c3747b40a3ee8596966c6d08271cdd2111a96b2561b4b8b4b82",
+      "bytes": 7905
+    },
+    "SECURITY.md": {
+      "sha3_512": "ad431a891a51fc57fbcacc42c6c9822b301bf9b996e919ba75f326238b7ded96688542823e08d04d9fef75d0e9282ae6d332381781aeb67acc53b62b8dedc63c",
+      "bytes": 1795
+    },
+    "examples/example.mjs": {
+      "sha3_512": "9a7ff6666caea766d881684a88b86a11b1cbd9b54cbd601cac27c6381f6258dd4e3a25d2169126014d71ce5f015309f0c061923a4fe165ecc61bf91c4d0d5651",
+      "bytes": 778
+    },
+    "examples/example.py": {
+      "sha3_512": "0549d53f3dde503268b6135a4a06af7f74d854c89911f11273a14c05fc16232eebbb2eb90eb39c453d60b76bda1490d58dbb0f69219d156747df360436268942",
+      "bytes": 946
+    },
+    "js/wallet-checklist.js": {
+      "sha3_512": "a34ad5ab761177ac22741e6f5f4189585b611fe6593022f941500407d62eceb31cdbcb89a63e7edb120f0533341f6fd9a4799f808ced70112b3f0d0fdbef6221",
+      "bytes": 28358
+    },
+    "js/wallet-checklist.test.mjs": {
+      "sha3_512": "911969ea027954acc57d8964519b4a71c0c498a42f7f6b98eec58a873bc3a1db82eef90e330024d02f19270ffae3c69658dd72a5033093fa7d8cb59834c57808",
+      "bytes": 6492
+    },
+    "package.json": {
+      "sha3_512": "c2ba94cd28e15c94a0f4153621364b9cba5760a98be90eb3e5a39a6ec75ed7c4340a1dc52e8c2901058f8f04fe7be38842692467a10abc677dea9f00b4e7de44",
+      "bytes": 623
+    },
+    "pyproject.toml": {
+      "sha3_512": "8c3f6a6a212522728aa8e789b4b1d9fede99f50f205aac3074d6c42436ede1d9dc057867d94a7196e35cf21a03ea12e141e5a35ea1fdca313b4a125b21214ea4",
+      "bytes": 670
+    },
+    "python/tests/test_wallet_checklist.py": {
+      "sha3_512": "79c32b06ad9a95525300b5f9706d56ca78619c133a5c565a68cd0ea8fca65299be253f64dedf0f6eed733c2d47111d3fb5b61e66736eb68cec77cf78aacbe0d8",
+      "bytes": 9580
+    },
+    "python/wallet_checklist/__init__.py": {
+      "sha3_512": "424fd6e3170c95a1502ea63b91470a67f06ad95f4bef62b42c3935e725959bbcd19163c097a0c4d83816ccbb0826d3368dbf8bade7acaad9091310bcf49e7e88",
+      "bytes": 590
+    },
+    "python/wallet_checklist/core.py": {
+      "sha3_512": "aea92d8da54c003fd72f481eb50458e9629136d0f90444e75f825c2c4714b24120218da5d37a0b70877dbb03f57a56d6c18226cc3651217033d50750c402b35e",
+      "bytes": 28862
+    }
+  }
+}

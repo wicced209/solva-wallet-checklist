@@ -1,0 +1,32 @@
+Wallet Security Checklist Library
+Copyright 2026 Jesse Armando Martinez Junior
+
+This product includes software developed by Jesse Armando Martinez Junior
+and extracted from the client-side wallet-security checklist pattern of
+the owner's non-custodial wallet work (SOLVA wallet project).
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may
+not use this file except in compliance with the License. You may obtain
+a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Trademark and scope notice
+--------------------------
+
+The Apache License 2.0 grants rights in this code only. It does not grant
+any right to use the names or marks SOLVA, CRSMCPAI, Jesse AI, or the
+owner's name, and no endorsement by the owner is implied by use of this
+library. Forks and derivatives must not present themselves as the
+owner's wallet, services, or official releases.
+
+Scope: this library is a client-side checklist, address-format, and
+pre-sign flagging aid. It is non-custodial, holds no assets or keys,
+contains no server code and no credentials, and is not a security audit.
+See README.md for the honest limits of what it does.

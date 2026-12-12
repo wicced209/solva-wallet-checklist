@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wallet-checklist"
+version = "0.1.0"
+description = "Client-side, non-custodial wallet security checklist library: eight-item scoring, address checksum verification, pre-sign flags, ML-KEM envelope backup plan. Refuses secret material."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Jesse Armando Martinez Junior" }]
+keywords = ["wallet", "security", "checklist", "non-custodial", "eip-55"]
+dependencies = []
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+
+[tool.setuptools.packages.find]
+where = ["python"]
